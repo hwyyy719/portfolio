@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+    color: #223044;
+    font-family: system-ui, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background: #17324d;
+    padding: 16px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 32px 20px 56px;
+}
+
+section {
+    margin-bottom: 32px;
+    scroll-margin-top: 20px;
+}
+
+#about {
+    padding: 32px 24px;
+    border-radius: 20px;
+    background: #e1edf9;
+    text-align: center;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: #254d72;
+    color: white;
+    font-size: 2rem;
+}
+
+h1 {
+    margin-bottom: 4px;
+}
+
+h2 {
+    color: #17324d;
+}
+
+.timeline {
+    padding-left: 22px;
+    border-left: 3px solid #8baac8;
+    list-style: none;
+}
+
+.timeline li {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+.timeline li::before {
+    position: absolute;
+    top: 0.6em;
+    left: -28px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #254d72;
+    content: "";
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.project-grid article {
+    padding: 20px;
+    border: 1px solid #dae4ee;
+    border-radius: 16px;
+    background: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-grid article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #17324d20;
+}
+
+.project-grid h3 {
+    margin-top: 0;
+}
+
+@media (max-width: 599px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .project-grid article {
+        transition: none;
+    }
+}
