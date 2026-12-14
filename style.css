@@ -132,3 +132,18 @@ h2 {
         transition: none;
     }
 }
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.skills-list li {
+    padding: 8px 16px;
+    border-radius: 24px;
+    background: #e1edf9;
+    color: #17324d;
+    font-weight: 600;
+}
