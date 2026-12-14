@@ -55,15 +55,13 @@ section {
 }
 
 .avatar {
-    display: grid;
-    place-items: center;
-    width: 88px;
-    height: 88px;
+    display: block;
+    width: 108px;
+    height: 108px;
     margin: 0 auto;
     border-radius: 50%;
-    background: #254d72;
-    color: white;
-    font-size: 2rem;
+    object-fit: cover;
+    object-position: center;
 }
 
 h1 {
