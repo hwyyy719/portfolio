@@ -132,3 +132,15 @@ h2 {
         transition: none;
     }
 }
+.skills-list label {
+    display: block;
+    margin-bottom: 14px;
+}
+
+.skills-list progress {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: 16px;
+    accent-color: #254d72;
+}
